@@ -1,0 +1,5 @@
+{
+  "name": "Neon Breakout: PromptWars Edition",
+  "description": "An elite-grade, high-performance Breakout implementation featuring smooth canvas rendering, progressive difficulty scaling, and a responsive neon aesthetic.",
+  "requestFramePermissions": []
+}
